@@ -1,18 +1,39 @@
 <!DOCTYPE html>
 <html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
 <body>
 
-<h1>Evgeny Proydakov Personal Page</h1>
+<h1>Evgeny Proydakov About Page</h1>
 
 <p>C++ engineer and technical leader from Rußland. Пишу на крестах ††.</p>
 <p>Part time speaker and writer. Life is too short for a malloc.</p>
-<span>Web Browser mini game: </span><a href="https://proydakov.github.io/zeptobird/">zeptobird</a>. </span>
-<span>My personal <a href="https://github.com/proydakov">github page</a></span>. <span>You are welcome.</span>
+<span>Web Browser mini game: <a href="https://proydakov.github.io/zeptobird/">zeptobird</a>.</span>
+<span>My personal <a href="https://github.com/proydakov">github page</a>.</span>
+<span>You are welcome.</span>
+
 <p></p>
 
 <iframe src="https://vk.com/video_ext.php?oid=-228047553&id=456239030&hd=2" width="853" height="480" allow="autoplay; encrypted-media; fullscreen; picture-in-picture;" frameborder="0" allowfullscreen></iframe>
 
-<p>λ3 enter your request</p>
+<p></p>
+
+<form id="sh" style="font-family:monospace">
+  <span style="color:#7ee787">λ3</span>
+  <input id="sh-in" placeholder="enter your request" autocomplete="off" style="background:none;border:0;outline:0;font:inherit;color:inherit;width:80%">
+</form>
+<div id="sh-out" style="font-family:monospace;color:#8b949e"></div>
+
+<script>
+document.getElementById('sh').onsubmit = e => {
+  e.preventDefault();
+  const v = document.getElementById('sh-in').value;
+  document.getElementById('sh-out').textContent = 'λ3 ' + v; // <- тут ваша реакция на Enter
+  e.target.reset();
+};
+</script>
 
 </body>
 </html>
